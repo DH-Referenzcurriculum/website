@@ -4,22 +4,9 @@ date: 2026-05-07T15:01:00+02:00
 description: "Thematische Schwerpunkte der Arbeitsgruppe Referenzcurriculum Digital Humanities."
 ---
 
-Die Arbeitsgruppe sammelt, strukturiert und diskutiert mögliche Ausgestaltungen von Studiengängen in den Digital Humanities. Dabei steht die Balance zwischen fachlicher Heterogenität und einer nachvollziehbaren Beschreibung von Kernbereichen im Mittelpunkt.
+Die Arbeitsgruppe sammelt, strukturiert und diskutiert mögliche Ausgestaltungen von Studiengängen in den Digital Humanities.
 
-## Zentrale Themenfelder
+* Die AG bietet **Orientierung über und für Studiengänge* und gibt Informationen, wie DH-Studiengänge aufgebaut sind und sein können. Dazu gehören Profile, Kompetenzbereiche, methodische Grundlagen und mögliche Spezialisierungen.
+* Dabei steht die Frage nach der Balance zwischen fachlicher **Heterogenität und Kernbereichen** in der Lehre im Mittelpunkt. 
+* Die AG unterstützt die **Weiterentwicklung von Studium und Lehre** durch gemeinsame Veranstaltungen und Publikationen.
 
-### Orientierung für Studiengänge
-
-Die AG bietet Informationen dazu, wie DH-Studiengänge aufgebaut sein können. Dazu gehören Profile, Kompetenzbereiche, methodische Grundlagen und mögliche Spezialisierungen.
-
-### Digitale Transformation der Geisteswissenschaften
-
-Im Fokus stehen Fragen danach, wie Wissen, kulturelles Erbe, Sprache, Bilder, Musik, Film oder Geschichte unter digitalen Bedingungen erforscht, dokumentiert und vermittelt werden.
-
-### Werkzeuge, Methoden und Reflexion
-
-Die Digital Humanities umfassen sowohl die Anwendung und Weiterentwicklung digitaler Werkzeuge als auch die Reflexion über ihre methodischen und theoretischen Voraussetzungen.
-
-### Unterschiedliche Fachprofile
-
-Das Feld reicht von stark informatisch geprägten Bereichen bis hin zu disziplinnahen, kultur- und textwissenschaftlichen Profilen. Das Mockup macht sichtbar, dass ein DH-Curriculum diese Vielfalt abbilden sollte.
