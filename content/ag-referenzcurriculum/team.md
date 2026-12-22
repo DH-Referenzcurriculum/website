@@ -28,5 +28,3 @@ partners:
   - label: "ADHO"
     url: "https://adho.org/"
 ---
-
-Die Teamseite zeigt, wie Personenprofile, Rollen und institutionelle Zugehörigkeiten in einem klaren Format dargestellt werden können.
